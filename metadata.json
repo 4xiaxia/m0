@@ -1,0 +1,8 @@
+{
+  "name": "东里村AI导览系统 (Dongli Village AI Tour Guide)",
+  "description": "基于AI的永泰县东里村文化旅游体验系统，包含智能导览、景点识别和个性化推荐功能。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
